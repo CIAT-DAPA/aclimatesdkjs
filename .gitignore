@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment files (keep the example)
+.env
+.env.*
+!.env.example
+
+# Test and tool caches
+coverage/
+.vitest/
+*.tsbuildinfo
+
+# Logs and OS files
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/

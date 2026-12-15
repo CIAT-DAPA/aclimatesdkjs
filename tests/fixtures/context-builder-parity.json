@@ -1,0 +1,473 @@
+{
+  "_comment": "Expected texts generated with the Python SDK (aclimatesdkpy.ContextBuilder) to keep both SDKs in sync.",
+  "inputs": {
+    "countries": [
+      {
+        "id": 1,
+        "name": "COLOMBIA",
+        "iso2": "CO"
+      },
+      {
+        "id": 4,
+        "name": "NICARAGUA",
+        "iso2": "NI"
+      }
+    ],
+    "locations": [
+      {
+        "id": 1,
+        "name": "CAMPUCANA",
+        "admin2_name": "Mocoa",
+        "admin1_name": "Putumayo",
+        "country_id": 3,
+        "country_name": "AMAZONIA",
+        "latitude": 1.2025,
+        "longitude": -76.68083333,
+        "altitude": 1400.0
+      },
+      {
+        "id": 2,
+        "name": "SIN DATOS",
+        "country_id": 3
+      }
+    ],
+    "locationsWithData": [
+      {
+        "id": 1,
+        "name": "CAMPUCANA",
+        "admin1_name": "Putumayo",
+        "country_id": 3,
+        "country_name": "AMAZONIA",
+        "latest_data": {
+          "date": "1996-10-01",
+          "measures": [
+            {
+              "measure_id": 7,
+              "measure_name": "Minimum temperature",
+              "measure_short_name": "tmin",
+              "measure_unit": "°C",
+              "value": 20.71
+            },
+            {
+              "measure_id": 8,
+              "measure_name": "Precipitation",
+              "measure_short_name": "prec",
+              "measure_unit": "mm",
+              "value": null
+            }
+          ]
+        }
+      },
+      {
+        "id": 2,
+        "name": "LA CHORRERA",
+        "country_id": 3,
+        "latest_data": null
+      }
+    ],
+    "daily": [
+      {
+        "id": 1,
+        "location_id": 10,
+        "location_name": "Palmira",
+        "measure_id": 1,
+        "measure_name": "Precipitation",
+        "measure_short_name": "prec",
+        "measure_unit": "mm",
+        "date": "2025-05-02",
+        "value": 12.5
+      },
+      {
+        "id": 2,
+        "location_id": 10,
+        "location_name": "Palmira",
+        "measure_id": 1,
+        "measure_name": "Precipitation",
+        "measure_short_name": "prec",
+        "measure_unit": "mm",
+        "date": "2025-05-01",
+        "value": 0.0
+      },
+      {
+        "id": 3,
+        "location_id": 10,
+        "location_name": "Palmira",
+        "measure_id": 1,
+        "measure_name": "Precipitation",
+        "measure_short_name": "prec",
+        "measure_unit": "mm",
+        "date": "2025-05-03",
+        "value": 30.25
+      },
+      {
+        "id": 4,
+        "location_id": 10,
+        "location_name": "Palmira",
+        "measure_id": 2,
+        "measure_name": "Maximum temperature",
+        "measure_short_name": "tmax",
+        "measure_unit": "°C",
+        "date": "2025-05-01",
+        "value": 31.4
+      }
+    ],
+    "monthly": [
+      {
+        "id": 1,
+        "location_id": 10,
+        "location_name": null,
+        "measure_id": 1,
+        "measure_name": "Precipitation",
+        "measure_short_name": "prec",
+        "measure_unit": "mm",
+        "date": "2025-03-01",
+        "value": 210.0
+      },
+      {
+        "id": 2,
+        "location_id": 10,
+        "location_name": null,
+        "measure_id": 1,
+        "measure_name": "Precipitation",
+        "measure_short_name": "prec",
+        "measure_unit": "mm",
+        "date": "2025-01-01",
+        "value": 80.5
+      },
+      {
+        "id": 3,
+        "location_id": 10,
+        "location_name": null,
+        "measure_id": 1,
+        "measure_name": "Precipitation",
+        "measure_short_name": "prec",
+        "measure_unit": "mm",
+        "date": "2025-02-01",
+        "value": 95.25
+      }
+    ],
+    "climatology": [
+      {
+        "id": 1,
+        "location_id": 10,
+        "location_name": "Palmira",
+        "measure_id": 1,
+        "measure_name": "Precipitation",
+        "measure_short_name": "prec",
+        "measure_unit": "mm",
+        "month": 3,
+        "value": 150.0
+      },
+      {
+        "id": 2,
+        "location_id": 10,
+        "location_name": "Palmira",
+        "measure_id": 1,
+        "measure_name": "Precipitation",
+        "measure_short_name": "prec",
+        "measure_unit": "mm",
+        "month": 1,
+        "value": 60.5
+      },
+      {
+        "id": 3,
+        "location_id": 10,
+        "location_name": "Palmira",
+        "measure_id": 1,
+        "measure_name": "Precipitation",
+        "measure_short_name": "prec",
+        "measure_unit": "mm",
+        "month": 2,
+        "value": 75.0
+      },
+      {
+        "id": 4,
+        "location_id": 10,
+        "location_name": "Palmira",
+        "measure_id": 1,
+        "measure_name": "Precipitation",
+        "measure_short_name": "prec",
+        "measure_unit": "mm",
+        "month": 12,
+        "value": 0.0
+      },
+      {
+        "id": 5,
+        "location_id": 10,
+        "location_name": "Palmira",
+        "measure_id": 1,
+        "measure_name": "Precipitation",
+        "measure_short_name": "prec",
+        "measure_unit": "mm",
+        "month": 7,
+        "value": 20.4
+      }
+    ],
+    "minmaxClimatology": [
+      {
+        "id": 2,
+        "name": "precipitation",
+        "location_id": 10,
+        "location_name": "Palmira",
+        "min_value": 0.0,
+        "min_month": 12,
+        "max_value": 150.0,
+        "max_month": 3
+      }
+    ],
+    "features": [
+      {
+        "id": 1,
+        "country_indicator_id": 1,
+        "title": "Temperature management",
+        "description": "Use shade nets.",
+        "type": "recommendation"
+      },
+      {
+        "id": 2,
+        "country_indicator_id": 1,
+        "title": "Short cycle varieties",
+        "description": null,
+        "type": "recommendation"
+      },
+      {
+        "id": 3,
+        "country_indicator_id": 1,
+        "title": "Percentile based",
+        "description": "Uses the 10th percentile.",
+        "type": "feature"
+      }
+    ],
+    "indicators": [
+      {
+        "id": 7,
+        "name": "Cold days",
+        "short_name": "TX10p",
+        "unit": "% days/year",
+        "type": "CLIMATE",
+        "temporality": "ANNUAL",
+        "indicator_category_id": 1,
+        "enable": true,
+        "features": []
+      }
+    ]
+  },
+  "cases": [
+    {
+      "language": "en",
+      "method": "countriesSummary",
+      "input": "countries",
+      "expected": "Countries available in AClimate:\n  - COLOMBIA (id=1, iso2=CO)\n  - NICARAGUA (id=4, iso2=NI)"
+    },
+    {
+      "language": "en",
+      "method": "countriesSummary",
+      "input": null,
+      "expected": "No countries were found in AClimate."
+    },
+    {
+      "language": "en",
+      "method": "locationsSummary",
+      "input": "locations",
+      "expected": "Found 2 location(s):\n  - [1] CAMPUCANA\n    Municipality: Mocoa\n    Region: Putumayo\n    Country: AMAZONIA\n    Coordinates: 1.2025, -76.6808\n    Altitude: 1400 msnm\n  - [2] SIN DATOS"
+    },
+    {
+      "language": "en",
+      "method": "locationsSummary",
+      "input": null,
+      "expected": "No locations were found with that name."
+    },
+    {
+      "language": "en",
+      "method": "currentConditionsSummary",
+      "input": "locationsWithData",
+      "expected": "Current conditions (2 locations):\n\n  CAMPUCANA, Putumayo (AMAZONIA) - id=1\n    Latest measurement: 1996-10-01\n    - Minimum temperature: 20.7 °C\n    - Precipitation: no data\n\n  LA CHORRERA\n    No recent data"
+    },
+    {
+      "language": "en",
+      "method": "currentConditionsSummary",
+      "input": null,
+      "expected": "No recent monitoring data was found."
+    },
+    {
+      "language": "en",
+      "method": "dailyClimateSummary",
+      "input": "daily",
+      "expected": "Daily historical data - Palmira:\n\n  Precipitation (mm):\n    Period: 2025-05-01 -> 2025-05-03 (3 days)\n    Average: 14.25\n    Minimum: 0.00 on 2025-05-01\n    Maximum: 30.25 on 2025-05-03\n\n  Maximum temperature (°C):\n    Period: 2025-05-01 -> 2025-05-01 (1 days)\n    Average: 31.40\n    Minimum: 31.40 on 2025-05-01\n    Maximum: 31.40 on 2025-05-01"
+    },
+    {
+      "language": "en",
+      "method": "dailyClimateSummary",
+      "input": null,
+      "expected": "No daily historical data was found for the period."
+    },
+    {
+      "language": "en",
+      "method": "monthlyClimateSummary",
+      "input": "monthly",
+      "expected": "Monthly historical data - location 10:\n\n  Precipitation (mm):\n    Period: January -> March\n    Monthly average: 128.58\n    Lowest month: 80.50 (January)\n    Highest month: 210.00 (March)"
+    },
+    {
+      "language": "en",
+      "method": "monthlyClimateSummary",
+      "input": null,
+      "expected": "No monthly historical data was found."
+    },
+    {
+      "language": "en",
+      "method": "climatologyNarrative",
+      "input": "climatology",
+      "expected": "Historical climatology (climate normals) - Palmira:\n\n  Precipitation [mm]:\n       January:     60.5  ########\n      February:     75.0  ##########\n         March:    150.0  ####################\n          July:     20.4  ##\n      December:      0.0  \n    -> Peak: March (150.0 mm)\n    -> Minimum: December (0.0 mm)"
+    },
+    {
+      "language": "en",
+      "method": "climatologyNarrative",
+      "input": null,
+      "expected": "No climatology data was found for this location."
+    },
+    {
+      "language": "en",
+      "method": "minmaxClimatologySummary",
+      "input": "minmaxClimatology",
+      "expected": "Climatological extremes - Palmira:\n  - precipitation: min=0.00 in December | max=150.00 in March"
+    },
+    {
+      "language": "en",
+      "method": "minmaxClimatologySummary",
+      "input": null,
+      "expected": "No climatology extremes were found."
+    },
+    {
+      "language": "en",
+      "method": "recommendationsNarrative",
+      "input": "features",
+      "expected": "Agronomic recommendations:\n  - Temperature management\n    Use shade nets.\n  - Short cycle varieties\n\nIndicator features:\n  - Percentile based\n    Uses the 10th percentile."
+    },
+    {
+      "language": "en",
+      "method": "recommendationsNarrative",
+      "input": null,
+      "expected": "No recommendations were found for this indicator in this country."
+    },
+    {
+      "language": "en",
+      "method": "indicatorsCatalogSummary",
+      "input": "indicators",
+      "expected": "Available agroclimatic indicators (1):\n  - [TX10p] Cold days - % days/year (ANNUAL, CLIMATE)"
+    },
+    {
+      "language": "en",
+      "method": "indicatorsCatalogSummary",
+      "input": null,
+      "expected": "No indicators were found for this country."
+    },
+    {
+      "language": "es",
+      "method": "countriesSummary",
+      "input": "countries",
+      "expected": "Paises disponibles en AClimate:\n  - COLOMBIA (id=1, iso2=CO)\n  - NICARAGUA (id=4, iso2=NI)"
+    },
+    {
+      "language": "es",
+      "method": "countriesSummary",
+      "input": null,
+      "expected": "No se encontraron paises en AClimate."
+    },
+    {
+      "language": "es",
+      "method": "locationsSummary",
+      "input": "locations",
+      "expected": "Se encontraron 2 ubicacion(es):\n  - [1] CAMPUCANA\n    Municipio: Mocoa\n    Region: Putumayo\n    Pais: AMAZONIA\n    Coordenadas: 1.2025, -76.6808\n    Altitud: 1400 msnm\n  - [2] SIN DATOS"
+    },
+    {
+      "language": "es",
+      "method": "locationsSummary",
+      "input": null,
+      "expected": "No se encontraron ubicaciones con ese nombre."
+    },
+    {
+      "language": "es",
+      "method": "currentConditionsSummary",
+      "input": "locationsWithData",
+      "expected": "Condiciones actuales (2 ubicaciones):\n\n  CAMPUCANA, Putumayo (AMAZONIA) - id=1\n    Ultima medicion: 1996-10-01\n    - Minimum temperature: 20.7 °C\n    - Precipitation: sin dato\n\n  LA CHORRERA\n    Sin datos recientes"
+    },
+    {
+      "language": "es",
+      "method": "currentConditionsSummary",
+      "input": null,
+      "expected": "No se encontraron datos de monitoreo recientes."
+    },
+    {
+      "language": "es",
+      "method": "dailyClimateSummary",
+      "input": "daily",
+      "expected": "Datos historicos diarios - Palmira:\n\n  Precipitation (mm):\n    Periodo: 2025-05-01 -> 2025-05-03 (3 dias)\n    Promedio: 14.25\n    Minimo: 0.00 el 2025-05-01\n    Maximo: 30.25 el 2025-05-03\n\n  Maximum temperature (°C):\n    Periodo: 2025-05-01 -> 2025-05-01 (1 dias)\n    Promedio: 31.40\n    Minimo: 31.40 el 2025-05-01\n    Maximo: 31.40 el 2025-05-01"
+    },
+    {
+      "language": "es",
+      "method": "dailyClimateSummary",
+      "input": null,
+      "expected": "No se encontraron datos historicos diarios para el periodo."
+    },
+    {
+      "language": "es",
+      "method": "monthlyClimateSummary",
+      "input": "monthly",
+      "expected": "Datos historicos mensuales - ubicacion 10:\n\n  Precipitation (mm):\n    Periodo: enero -> marzo\n    Promedio mensual: 128.58\n    Mes mas bajo: 80.50 (enero)\n    Mes mas alto: 210.00 (marzo)"
+    },
+    {
+      "language": "es",
+      "method": "monthlyClimateSummary",
+      "input": null,
+      "expected": "No se encontraron datos historicos mensuales."
+    },
+    {
+      "language": "es",
+      "method": "climatologyNarrative",
+      "input": "climatology",
+      "expected": "Climatologia historica (normales climaticas) - Palmira:\n\n  Precipitation [mm]:\n         enero:     60.5  ########\n       febrero:     75.0  ##########\n         marzo:    150.0  ####################\n         julio:     20.4  ##\n     diciembre:      0.0  \n    -> Pico: marzo (150.0 mm)\n    -> Minimo: diciembre (0.0 mm)"
+    },
+    {
+      "language": "es",
+      "method": "climatologyNarrative",
+      "input": null,
+      "expected": "No se encontraron datos de climatologia para esta ubicacion."
+    },
+    {
+      "language": "es",
+      "method": "minmaxClimatologySummary",
+      "input": "minmaxClimatology",
+      "expected": "Extremos climatologicos - Palmira:\n  - precipitation: min=0.00 en diciembre | max=150.00 en marzo"
+    },
+    {
+      "language": "es",
+      "method": "minmaxClimatologySummary",
+      "input": null,
+      "expected": "No se encontraron extremos de climatologia."
+    },
+    {
+      "language": "es",
+      "method": "recommendationsNarrative",
+      "input": "features",
+      "expected": "Recomendaciones agronomicas:\n  - Temperature management\n    Use shade nets.\n  - Short cycle varieties\n\nCaracteristicas del indicador:\n  - Percentile based\n    Uses the 10th percentile."
+    },
+    {
+      "language": "es",
+      "method": "recommendationsNarrative",
+      "input": null,
+      "expected": "No se encontraron recomendaciones para este indicador en este pais."
+    },
+    {
+      "language": "es",
+      "method": "indicatorsCatalogSummary",
+      "input": "indicators",
+      "expected": "Indicadores agro-climaticos disponibles (1):\n  - [TX10p] Cold days - % days/year (ANNUAL, CLIMATE)"
+    },
+    {
+      "language": "es",
+      "method": "indicatorsCatalogSummary",
+      "input": null,
+      "expected": "No se encontraron indicadores para este pais."
+    }
+  ]
+}
